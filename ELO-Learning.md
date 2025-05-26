@@ -11,3 +11,24 @@ Proking Solutions, is pioneering the future of business automation through innov
 Their mission is to make advanced technology accessible to businesses of all sizes. They're committed to helping their clients navigate the rapidly evolving digital landscape with custom solutions that address their unique challenges.
 
 Read more about them here: https://proking.solutions/
+
+## The team
+
+Team Zero Day is a skilled group of developers and designers with strong technical foundations and full-spectrum software experience, from sleek frontends to scalable backends.
+
+### Diverse by Design
+
+We're a team of five representing different genders, cultures, and languages. Together, we speak all 11 official South African languages, plus French and Spanish. This diversity shapes our thinking and sharpens our work.
+
+### Industry Know-How
+
+Our experience spans e-commerce, UI/UX, cybersecurity, and digital marketing—blending tech with user insight.
+
+### Tech Expertise and Full-Cycle Development
+
+We code in Java, JavaScript, C++, Python, SQL, and more, using tools like React, Vue, Node.js, and Docker. From frontend to backend, we handle everything—from planning to deployment—delivering clean, reliable code.
+
+### Collaboration and Agile Problem Solving
+
+Clear communication and teamwork are at our core. We adapt quickly, troubleshoot effectively, and stay focused on delivering solutions, ensuring we stay responsive to challenges and feedback.
+
