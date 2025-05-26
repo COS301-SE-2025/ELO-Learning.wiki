@@ -4,7 +4,7 @@ ELO Learning (working title) is an innovative educational app designed to make l
 
 The platform encourages growth through competitive, skill-based challenges—such as ranked matches against peers—and a dynamic reward system that motivates progress. By breaking down traditional educational silos, ELO Learning empowers students to advance at their own pace and unlock their full potential.
 
-##The client
+## The client
 
 Proking Solutions, is pioneering the future of business automation through innovative Al solutions. Their young and dynamic team combines technical expertise with fresh perspectives to deliver transformative results. They believe in empowering businesses to achieve more with less, leveraging the power of artificial intelligence to drive efficiency and growth. They bring agility, creativity, and personalised attention to every project.
 
