@@ -43,12 +43,12 @@ node src/server.js`
 
 ## 3.3 Frontend Setup
 
-`cd frontend
+```cd frontend
 # Create a .env file manually in the frontend directory and set
 NEXT_PUBLIC_API_URL to your backend URL
 # Install dependencies
 yarn install
 yarn build
 # Start development server
-yarn dev`
+yarn dev```
 
