@@ -61,3 +61,45 @@ yarn build
 # Start development server
 yarn dev
 ```
+
+## 4. Deployment / Running
+4.1 Vercel Deployment
+The application has been deployed and is accessible at: [https://elo-learning.co.za](https://elo-learning.co.za).
+(If re-deployment is required, please refer to the hosting provider’s documentation or
+DevOps team instructions.)
+
+## 4.2 Render Deployment
+The services used by the application are deployed and accessible at:[https://elo-learning.onrender.com](https://elo-learning.onrender.com)
+
+## 4.3 CI/CD
+All commits to the development branch trigger GitHub Actions which:
+* Run backend and frontend lint tests
+* Execute Jest unit tests for backend
+* Run Cypress integration tests for frontend
+* Validate database schema sync
+
+All commits to the main branch trigger GitHub Actions which:
+* Run backend and frontend lint tests
+* Execute Jest unit tests for backend
+* Run Cypress integration tests for frontend
+* Validate database schema sync
+* Deploy to Vercel
+* Deploy the backend to render
+
+## 4.3 Testing
+```# Backend (Jest)
+cd backend
+npm test
+# Frontend (Cypress)*
+cd frontend
+npx cypress open
+```
+
+Ensure Cypress is properly configured with the base URL pointing to your local or deployed
+frontend instance. For the Cypress tests to run, it is required that the frontend be running.
+
+5. Additional Notes
+
+* Use Supabase or pgAdmin to inspect or manually edit the PostgreSQL database.
+* Use Postman to test REST API endpoints (/api/...).
+* Refer to the [User Manual](https://drive.google.com/file/d/1_ukigKbH-mRQ3RIWRLJBoKM6OxOwE7HE/view) for usage instructions after deployment.
