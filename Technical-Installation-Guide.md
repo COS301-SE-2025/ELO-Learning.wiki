@@ -23,8 +23,8 @@ Ensure the following tools are installed on your system:
 ## 3.1 Clone the Repositories
 HTTP:
 
-`git clone https://github.com/COS301-SE-2025/ELO-Learning.git`
-`cd ELO-Learning`
+```git clone https://github.com/COS301-SE-2025/ELO-Learning.git\
+cd ELO-Learning```
 
 SSH (recommended):
 
