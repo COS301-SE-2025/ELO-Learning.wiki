@@ -23,13 +23,13 @@ Ensure the following tools are installed on your system:
 ## 3.1 Clone the Repositories
 HTTP:
 
-`git clone https://github.com/COS301-SE-2025/ELO-Learning.git
-cd ELO-Learning`
+```git clone https://github.com/COS301-SE-2025/ELO-Learning.git
+cd ELO-Learning```
 
 SSH (recommended):
 
-`git clone git@github.com:COS301-SE-2025/ELO-Learning.git
-cd ELO-Learning`
+```git clone git@github.com:COS301-SE-2025/ELO-Learning.git
+cd ELO-Learning```
 
 ## 3.2 Backend Setup
 
@@ -39,7 +39,7 @@ credentials, ports, and secrets
 # Install dependencies
 npm install
 # Start development server
-node src/server.js
+node src/server.js```
 
 ## 3.3 Frontend Setup
 
@@ -50,4 +50,4 @@ NEXT_PUBLIC_API_URL to your backend URL
 yarn install
 yarn build
 # Start development server
-yarn dev
+yarn dev ```
