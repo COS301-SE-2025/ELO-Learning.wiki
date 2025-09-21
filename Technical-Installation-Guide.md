@@ -50,5 +50,4 @@ NEXT_PUBLIC_API_URL to your backend URL
 yarn install
 yarn build
 # Start development server
-yarn dev```
-
+yarn dev
