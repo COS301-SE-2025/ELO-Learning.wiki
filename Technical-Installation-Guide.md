@@ -33,13 +33,13 @@ cd ELO-Learning`
 
 ## 3.2 Backend Setup
 
-`cd backend
+```cd backend
 # Create a .env file manually in the backend directory and add your DB
 credentials, ports, and secrets
 # Install dependencies
 npm install
 # Start development server
-node src/server.js`
+node src/server.js
 
 ## 3.3 Frontend Setup
 
