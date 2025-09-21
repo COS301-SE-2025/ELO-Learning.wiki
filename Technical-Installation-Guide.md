@@ -22,14 +22,17 @@ Ensure the following tools are installed on your system:
 # 3. Installation
 ## 3.1 Clone the Repositories
 HTTP:
+
 ```git clone https://github.com/COS301-SE-2025/ELO-Learning.git
 cd ELO-Learning```
 
 SSH (recommended):
+
 ```git clone git@github.com:COS301-SE-2025/ELO-Learning.git
 cd ELO-Learning```
 
 ## 3.2 Backend Setup
+
 ```cd backend
 # Create a .env file manually in the backend directory and add your DB
 credentials, ports, and secrets
@@ -39,6 +42,7 @@ npm install
 node src/server.js```
 
 ## 3.3 Frontend Setup
+
 ```cd frontend
 # Create a .env file manually in the frontend directory and set
 NEXT_PUBLIC_API_URL to your backend URL
